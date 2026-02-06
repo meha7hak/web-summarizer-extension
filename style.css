@@ -1,0 +1,46 @@
+* {
+    box-sizing: border-box;
+  }
+  
+  body {
+    margin: 0;
+    padding: 14px;
+    width: 420px;
+    min-height: 380px;
+    font-family: system-ui, Arial, sans-serif;
+    background: #0f172a;
+    color: #e5e7eb;
+    border-radius: 18px;          /* popup rounding */
+  }
+  
+  h3 {
+    margin-top: 0;
+    text-align: center;
+    font-weight: 600;
+  }
+  
+  button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 12px;         /* rounded button */
+    background: #2fde9e;
+    color: #1d1d1e;
+    font-weight: 600;
+    cursor: pointer;
+  }
+  
+  button:hover {
+    opacity: 0.9;
+  }
+  
+  #output {
+    margin-top: 14px;
+    padding: 12px;
+    max-height: 260px;
+    overflow-y: auto;
+    background: #020617;
+    border-radius: 14px;         /* rounded content box */
+    font-size: 14px;
+    line-height: 1.6;
+  }

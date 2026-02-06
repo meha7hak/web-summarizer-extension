@@ -1,0 +1,15 @@
+{
+    "manifest_version": 3,
+    "name": "Quick Read",
+    "version": "1.0",
+    "description": "Extracts brief information from the webpages.",
+    "permissions":["activeTab"],
+
+    "action":{
+        "default_popup":"popup.html"
+    },
+    "content_scripts":[{
+        "matches":["<all_urls>"],
+        "js":["content.js"]
+    }]
+}
